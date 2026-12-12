@@ -1,0 +1,444 @@
+{
+  "kriteria": [
+    {
+      "kode": "K01",
+      "nama": "Tertarik Rekayasa Perangkat Lunak & Logika Coding",
+      "kategori": "Minat",
+      "bobot_pakar": 0.85,
+      "pertanyaan": "Apakah Anda tertarik membuat aplikasi dan menulis kode program?"
+    },
+    {
+      "kode": "K02",
+      "nama": "Suka Analisis Pola Data & Statistik",
+      "kategori": "Minat",
+      "bobot_pakar": 0.85,
+      "pertanyaan": "Apakah Anda suka mengeksplorasi data angka dan grafik statistik?"
+    },
+    {
+      "kode": "K03",
+      "nama": "Tertarik Keamanan Jaringan & Analisis Celah",
+      "kategori": "Minat",
+      "bobot_pakar": 0.9,
+      "pertanyaan": "Apakah Anda tertantang mempelajari proteksi sistem & hacking etis?"
+    },
+    {
+      "kode": "K04",
+      "nama": "Menyukai Desain UI/UX & Interaksi Pengguna",
+      "kategori": "Minat",
+      "bobot_pakar": 0.8,
+      "pertanyaan": "Apakah Anda menikmati mendesain antarmuka visual aplikasi yang intuitif?"
+    },
+    {
+      "kode": "K05",
+      "nama": "Tertarik Arsitektur Cloud, Server & Jaringan",
+      "kategori": "Minat",
+      "bobot_pakar": 0.85,
+      "pertanyaan": "Apakah Anda tertarik konfigurasi server Linux, router & cloud?"
+    },
+    {
+      "kode": "K06",
+      "nama": "Nilai Tinggi Matematika Diskrit & Logika",
+      "kategori": "Nilai",
+      "bobot_pakar": 0.8,
+      "pertanyaan": "Apakah nilai Anda kuat di Matematika Diskrit atau Logika?"
+    },
+    {
+      "kode": "K07",
+      "nama": "Nilai Tinggi Statistika & Analisis Numerik",
+      "kategori": "Nilai",
+      "bobot_pakar": 0.85,
+      "pertanyaan": "Apakah nilai Anda tinggi di Statistika atau Probabilitas?"
+    },
+    {
+      "kode": "K08",
+      "nama": "Nilai Tinggi Praktikum Jaringan / Komputer",
+      "kategori": "Nilai",
+      "bobot_pakar": 0.75,
+      "pertanyaan": "Apakah nilai praktikum Anda unggul di Jaringan Komputer atau OS?"
+    },
+    {
+      "kode": "K09",
+      "nama": "Bakat Seni Grafis & Komunikasi Visual",
+      "kategori": "Nilai",
+      "bobot_pakar": 0.75,
+      "pertanyaan": "Apakah Anda memiliki bakat desain grafis atau komunikasi visual?"
+    },
+    {
+      "kode": "K10",
+      "nama": "Nilai Tinggi Algoritma & Pemrograman Dasar",
+      "kategori": "Nilai",
+      "bobot_pakar": 0.9,
+      "pertanyaan": "Apakah Anda meraih nilai tinggi dalam algoritma atau coding dasar?"
+    },
+    {
+      "kode": "K11",
+      "nama": "Gaya Belajar Problem Solver Algoritma Rumit",
+      "kategori": "Gaya Belajar",
+      "bobot_pakar": 0.8,
+      "pertanyaan": "Apakah Anda suka memecahkan teka-teki logika yang rumit & teliti?"
+    },
+    {
+      "kode": "K12",
+      "nama": "Gaya Belajar Eksperimental Dataset & Prediksi",
+      "kategori": "Gaya Belajar",
+      "bobot_pakar": 0.85,
+      "pertanyaan": "Apakah Anda lebih mudah paham lewat visualisasi dataset & grafik?"
+    },
+    {
+      "kode": "K13",
+      "nama": "Gaya Belajar Skeptis & Investigasi Celah Sistem",
+      "kategori": "Gaya Belajar",
+      "bobot_pakar": 0.9,
+      "pertanyaan": "Apakah Anda selalu mencari celah kelemahan sistem di balik layar?"
+    },
+    {
+      "kode": "K14",
+      "nama": "Gaya Belajar Empatis & Riset Kebutuhan Pengguna",
+      "kategori": "Gaya Belajar",
+      "bobot_pakar": 0.8,
+      "pertanyaan": "Apakah Anda senang riset perilaku orang saat memakai aplikasi?"
+    },
+    {
+      "kode": "K15",
+      "nama": "Gaya Belajar Hands-On Simulasi Jaringan & Server",
+      "kategori": "Gaya Belajar",
+      "bobot_pakar": 0.85,
+      "pertanyaan": "Apakah Anda senang praktik langsung di terminal Linux & cloud?"
+    }
+  ],
+  "jurusan": [
+    {
+      "kode": "JUR01",
+      "nama": "Teknik Informatika",
+      "deskripsi": "Fokus pada algoritma, rekayasa perangkat lunak berskala besar, dan sistem cerdas AI.",
+      "kurikulum_inti": [
+        "Struktur Data & Algoritma",
+        "Pemrograman Berorientasi Objek",
+        "Basis Data Lanjut",
+        "Rekayasa Perangkat Lunak"
+      ],
+      "akreditasi": "Unggul (A)",
+      "gelar": "S.Kom"
+    },
+    {
+      "kode": "JUR02",
+      "nama": "Sistem Informasi",
+      "deskripsi": "Menjembatani proses bisnis korporasi dengan solusi IT, tata kelola sistem, dan UI/UX interaktif.",
+      "kurikulum_inti": [
+        "Analisis & Perancangan Sistem",
+        "Enterprise Systems (ERP)",
+        "UI/UX Design",
+        "Manajemen Proyek TI"
+      ],
+      "akreditasi": "Unggul (A)",
+      "gelar": "S.Kom"
+    },
+    {
+      "kode": "JUR03",
+      "nama": "Teknologi Informasi & Jaringan",
+      "deskripsi": "Fokus pada infrastruktur telekomunikasi, sistem operasi server, virtualisasi cloud, dan IoT.",
+      "kurikulum_inti": [
+        "Jaringan Komputer Lanjut",
+        "Administrasi Server Linux",
+        "Cloud Computing Architecture",
+        "Sistem Terdistribusi"
+      ],
+      "akreditasi": "Baik Sekali (B+)",
+      "gelar": "S.Kom"
+    },
+    {
+      "kode": "JUR04",
+      "nama": "Keamanan Siber & Forensik Digital",
+      "deskripsi": "Fokus pada pertahanan siber, ethical hacking, digital forensics, dan proteksi integritas data.",
+      "kurikulum_inti": [
+        "Keamanan Jaringan & OS",
+        "Kriptografi Terapan",
+        "Penetration Testing & Security Audit",
+        "Digital Forensics"
+      ],
+      "akreditasi": "Unggul (A)",
+      "gelar": "S.Kom"
+    },
+    {
+      "kode": "JUR05",
+      "nama": "Sains Data",
+      "deskripsi": "Fokus pada pemodelan statistik matematika, machine learning, dan analisis mahadata analitik.",
+      "kurikulum_inti": [
+        "Statistika & Probabilitas Terapan",
+        "Python for Data Science",
+        "Machine Learning & AI",
+        "Big Data Analytics & Spark"
+      ],
+      "akreditasi": "Unggul (A)",
+      "gelar": "S.Kom"
+    }
+  ],
+  "karier": [
+    {
+      "kode": "KAR01",
+      "nama": "Software Engineer / Backend Developer",
+      "deskripsi": "Merancang arsitektur backend, REST/gRPC API, dan optimasi database berkinerja tinggi.",
+      "prospek_kerja": "Permintaan tinggi di perusahaan teknologi, perbankan, dan startup.",
+      "sertifikasi_rekomendasi": [
+        "Oracle Java Certified",
+        "AWS Developer Associate",
+        "PostgreSQL Associate"
+      ],
+      "kisaran_gaji_entry": "Rp 7.000.000 - Rp 14.000.000",
+      "langkah_belajar": [
+        "Kuasai OOP & SOLID principles.",
+        "Kuasai struktur data manual & algoritma.",
+        "Pelajari REST API & database query.",
+        "Pahami containerization Docker."
+      ]
+    },
+    {
+      "kode": "KAR02",
+      "nama": "Data Scientist / ML Engineer",
+      "deskripsi": "Membangun model machine learning, pipeline data prediktif, dan solusi analitik terotomasi.",
+      "prospek_kerja": "Pertumbuhan tinggi di sektor AI, fintech, edutech, dan analitik data.",
+      "sertifikasi_rekomendasi": [
+        "Google Professional Data Engineer",
+        "TensorFlow Certificate",
+        "IBM Data Science"
+      ],
+      "kisaran_gaji_entry": "Rp 8.000.000 - Rp 16.000.000",
+      "langkah_belajar": [
+        "Perkuat aljabar linier dan statistika.",
+        "Kuasai NumPy, Pandas, Scikit-Learn.",
+        "Latih pemodelan ML terapan.",
+        "Bangun portofolio data riil di Kaggle."
+      ]
+    },
+    {
+      "kode": "KAR03",
+      "nama": "Cyber Security Analyst / Pentester",
+      "deskripsi": "Mendeteksi kerentanan aplikasi/jaringan dan audit pertahanan siber.",
+      "prospek_kerja": "Tinggi di sektor perbankan, fintech, dan konsultansi cybersecurity.",
+      "sertifikasi_rekomendasi": [
+        "CompTIA Security+",
+        "CEH v12",
+        "OSCP"
+      ],
+      "kisaran_gaji_entry": "Rp 8.500.000 - Rp 17.000.000",
+      "langkah_belajar": [
+        "Kuasai protokol jaringan (TCP/IP, Wireshark).",
+        "Pelajari administrasi Linux & bash scripting.",
+        "Pahami OWASP Top 10 web vulnerabilities.",
+        "Latihan lab di TryHackMe & HackTheBox."
+      ]
+    },
+    {
+      "kode": "KAR04",
+      "nama": "UI/UX Designer & Product Specialist",
+      "deskripsi": "Merancang wireframe, prototipe fungsional, dan usability testing.",
+      "prospek_kerja": "Tinggi seiring transformasi digital pada produk aplikasi web & mobile.",
+      "sertifikasi_rekomendasi": [
+        "Google UX Design Certificate",
+        "NN/g UX Master"
+      ],
+      "kisaran_gaji_entry": "Rp 6.500.000 - Rp 13.000.000",
+      "langkah_belajar": [
+        "Pahami metodologi Design Thinking.",
+        "Kuasai fitur-fitur profesional Figma.",
+        "Lakukan riset pengguna & usability test.",
+        "Publikasikan studi kasus UX di portofolio."
+      ]
+    },
+    {
+      "kode": "KAR05",
+      "nama": "Cloud & DevOps / Network Engineer",
+      "deskripsi": "Mengelola infrastruktur cloud server, otomasi CI/CD, dan keandalan sistem.",
+      "prospek_kerja": "Fondasi vital infrastruktur digital modern dengan jenjang karier luas.",
+      "sertifikasi_rekomendasi": [
+        "Cisco CCNA",
+        "AWS Solutions Architect",
+        "CKA Kubernetes"
+      ],
+      "kisaran_gaji_entry": "Rp 7.500.000 - Rp 15.000.000",
+      "langkah_belajar": [
+        "Pahami routing, subnetting IP, firewall, dan VPN.",
+        "Kuasai Linux enterprise & automasi shell.",
+        "Pelajari container Docker & Kubernetes.",
+        "Bangun CI/CD pipeline di cloud platform."
+      ]
+    }
+  ],
+  "aturan": [
+    {
+      "kode_solusi": "JUR01",
+      "kode_kriteria": "K01",
+      "cf_pakar": 0.85
+    },
+    {
+      "kode_solusi": "JUR01",
+      "kode_kriteria": "K06",
+      "cf_pakar": 0.8
+    },
+    {
+      "kode_solusi": "JUR01",
+      "kode_kriteria": "K10",
+      "cf_pakar": 0.9
+    },
+    {
+      "kode_solusi": "JUR01",
+      "kode_kriteria": "K11",
+      "cf_pakar": 0.8
+    },
+    {
+      "kode_solusi": "JUR02",
+      "kode_kriteria": "K04",
+      "cf_pakar": 0.8
+    },
+    {
+      "kode_solusi": "JUR02",
+      "kode_kriteria": "K09",
+      "cf_pakar": 0.75
+    },
+    {
+      "kode_solusi": "JUR02",
+      "kode_kriteria": "K14",
+      "cf_pakar": 0.85
+    },
+    {
+      "kode_solusi": "JUR02",
+      "kode_kriteria": "K01",
+      "cf_pakar": 0.6
+    },
+    {
+      "kode_solusi": "JUR03",
+      "kode_kriteria": "K05",
+      "cf_pakar": 0.85
+    },
+    {
+      "kode_solusi": "JUR03",
+      "kode_kriteria": "K08",
+      "cf_pakar": 0.8
+    },
+    {
+      "kode_solusi": "JUR03",
+      "kode_kriteria": "K15",
+      "cf_pakar": 0.85
+    },
+    {
+      "kode_solusi": "JUR03",
+      "kode_kriteria": "K06",
+      "cf_pakar": 0.65
+    },
+    {
+      "kode_solusi": "JUR04",
+      "kode_kriteria": "K03",
+      "cf_pakar": 0.9
+    },
+    {
+      "kode_solusi": "JUR04",
+      "kode_kriteria": "K08",
+      "cf_pakar": 0.75
+    },
+    {
+      "kode_solusi": "JUR04",
+      "kode_kriteria": "K13",
+      "cf_pakar": 0.9
+    },
+    {
+      "kode_solusi": "JUR04",
+      "kode_kriteria": "K05",
+      "cf_pakar": 0.7
+    },
+    {
+      "kode_solusi": "JUR05",
+      "kode_kriteria": "K02",
+      "cf_pakar": 0.9
+    },
+    {
+      "kode_solusi": "JUR05",
+      "kode_kriteria": "K07",
+      "cf_pakar": 0.85
+    },
+    {
+      "kode_solusi": "JUR05",
+      "kode_kriteria": "K12",
+      "cf_pakar": 0.85
+    },
+    {
+      "kode_solusi": "JUR05",
+      "kode_kriteria": "K06",
+      "cf_pakar": 0.8
+    },
+    {
+      "kode_solusi": "KAR01",
+      "kode_kriteria": "K01",
+      "cf_pakar": 0.9
+    },
+    {
+      "kode_solusi": "KAR01",
+      "kode_kriteria": "K10",
+      "cf_pakar": 0.9
+    },
+    {
+      "kode_solusi": "KAR01",
+      "kode_kriteria": "K11",
+      "cf_pakar": 0.85
+    },
+    {
+      "kode_solusi": "KAR02",
+      "kode_kriteria": "K02",
+      "cf_pakar": 0.9
+    },
+    {
+      "kode_solusi": "KAR02",
+      "kode_kriteria": "K07",
+      "cf_pakar": 0.85
+    },
+    {
+      "kode_solusi": "KAR02",
+      "kode_kriteria": "K12",
+      "cf_pakar": 0.85
+    },
+    {
+      "kode_solusi": "KAR03",
+      "kode_kriteria": "K03",
+      "cf_pakar": 0.95
+    },
+    {
+      "kode_solusi": "KAR03",
+      "kode_kriteria": "K13",
+      "cf_pakar": 0.9
+    },
+    {
+      "kode_solusi": "KAR03",
+      "kode_kriteria": "K05",
+      "cf_pakar": 0.75
+    },
+    {
+      "kode_solusi": "KAR04",
+      "kode_kriteria": "K04",
+      "cf_pakar": 0.9
+    },
+    {
+      "kode_solusi": "KAR04",
+      "kode_kriteria": "K09",
+      "cf_pakar": 0.8
+    },
+    {
+      "kode_solusi": "KAR04",
+      "kode_kriteria": "K14",
+      "cf_pakar": 0.85
+    },
+    {
+      "kode_solusi": "KAR05",
+      "kode_kriteria": "K05",
+      "cf_pakar": 0.9
+    },
+    {
+      "kode_solusi": "KAR05",
+      "kode_kriteria": "K08",
+      "cf_pakar": 0.8
+    },
+    {
+      "kode_solusi": "KAR05",
+      "kode_kriteria": "K15",
+      "cf_pakar": 0.85
+    }
+  ]
+}

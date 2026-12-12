@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+~$*
+alat_pembuat_dokumen/
+*.doc
+*.docx
+*.pdf
+screenshoot/
