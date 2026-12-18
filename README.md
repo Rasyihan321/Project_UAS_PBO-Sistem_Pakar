@@ -6,6 +6,9 @@ Anggota kelompok:
 
 - Andi Rasyihan Jawahir (105841111524)
 - Muhammad Rafly Aprial Ridho (105841120324)
+- Muhamad Pasyafatir Adiyat (105841119024)
+- Ahmad Ali Dwil Zaydi (105841120224)
+- Emil Rahmat (105841119124)
 
 Aplikasi ini berjalan di terminal. Pengguna menjawab 15 pertanyaan dengan skala keyakinan 1 sampai 6, lalu sistem menghitung rekomendasi jurusan kuliah dan peminatan karier IT dengan metode Certainty Factor.
 
